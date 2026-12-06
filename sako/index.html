@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s-8-7-8-12.5a8 8 0 0 1 16 0C20 15 12 22 12 22z' fill='%230e6b63'/%3E%3Ccircle cx='12' cy='9.5' r='3' fill='%23fff'/%3E%3C/svg%3E">
-<title>Peta Orthophoto PLTM Sako</title>
-<meta name="description" content="Peta orthophoto PLTM Sako, Kabupaten Pesisir Selatan (2026): ortofoto, DTM LiDAR, dan titik kontrol GNSS.">
+<title>PLTM Sako · WebGIS Output Magang</title>
+<meta name="description" content="Peta ortofoto PLTM Sako, Kabupaten Pesisir Selatan (2026): ortofoto, DTM LiDAR, dan titik kontrol GNSS.">
 <link rel="stylesheet" href="../lib/leaflet.css">
 <script>(function(){var t=null;try{t=localStorage.getItem("tema-peta")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;})();</script>
 <style>
@@ -351,12 +351,12 @@ header .eyebrow{padding-right:96px}
 <div id="app">
 <aside id="side">
   <header>
-    <div class="eyebrow"><svg class="i" style="width:14px;height:14px"><use href="#i-pin"/></svg>WebGIS orthophoto <span class="yr">2026</span></div>
-    <h1 id="judul">Peta Orthophoto PLTM Sako</h1>
-    <p id="subjudul">Kabupaten Pesisir Selatan · Sumatera Barat · 2026</p>
-    <a id="back" href="../index.html" title="Kembali ke halaman utama (peta semua lokasi)"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>Kembali ke halaman utama</a>
-    <div class="kpi" id="kpi"><div><b>4,53</b><span>cm/piksel ortofoto</span></div><div><b>11</b><span>titik BM &amp; CP</span></div><div><b>0,194</b><span>m CE90</span></div><div><b>0,091</b><span>m LE90</span></div></div>
-    <div class="credit"><div class="lk kilau"><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><span><b>Dibuat oleh</b><span class="nmp"><i>Tim Magang Berdampak,</i> <i>PT. Tortuga Xcel Dynamics</i></span></span></div>
+    <div class="eyebrow"><svg class="i" style="width:14px;height:14px"><use href="#i-pin"/></svg>WebGIS ortofoto <span class="yr">2026</span></div>
+    <h1 id="judul">Peta Ortofoto PLTM Sako</h1>
+    <p id="subjudul">PLTM Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan · Sumatera Barat</p>
+    <a id="back" href="../index.html" title="Kembali ke peta utama (semua lokasi dan output magang)"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>Kembali ke peta utama</a>
+    <div class="kpi" id="kpi"><div><b>4,53</b><span>cm/piksel ortofoto</span></div><div><b>11</b><span>titik kontrol</span></div><div><b>123</b><span>ha luas area</span></div><div><b>142–347</b><span>m tinggi DTM</span></div></div>
+    <div class="credit"><div class="lk kilau"><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><span><b>Dibuat oleh</b><span class="nmp"><i>Tim Magang Berdampak,</i> <i>PT Tortuga Xcel Dynamics</i></span></span></div>
     <button id="theme" type="button"></button>
     <button id="toggle" aria-expanded="true"><span>Sembunyikan</span></button>
   </header>
@@ -369,7 +369,7 @@ header .eyebrow{padding-right:96px}
     <h2>Lapisan survei</h2>
     <div class="card">
       <div class="lyr"><span class="ic"><svg class="i"><use href="#i-img"/></svg></span>
-        <label for="c-citra">Citra ortofoto<small>Foto udara 27 Nov 2026 · resolusi 4,53 cm/piksel · ubin web sampai ±7,5 cm/piksel (zoom 21)</small></label>
+        <label for="c-citra">Citra ortofoto<small>Foto udara 27 November 2026 · resolusi 4,53 cm/piksel · ubin web sampai ±7,5 cm/piksel (zoom 21)</small></label>
         <span class="sw-t"><input type="checkbox" id="c-citra" checked><i></i></span></div>
       <div class="op"><span>Transparansi</span><input type="range" id="o-citra" min="0" max="1" step=".05" value="1"></div>
     </div>
@@ -382,7 +382,7 @@ header .eyebrow{padding-right:96px}
     </div>
     <div class="card">
       <div class="lyr"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span>
-        <label for="c-titik">Titik kontrol GNSS<small>2 benchmark dan 9 control point, GNSS statik</small></label>
+        <label for="c-titik">Titik kontrol GNSS<small>2 BM, 9 CP · GNSS statik</small></label>
         <span class="sw-t"><input type="checkbox" id="c-titik" checked><i></i></span></div>
     </div>
     <div class="card">
@@ -398,17 +398,17 @@ header .eyebrow{padding-right:96px}
   <section class="tab" id="t-tentang">
     <h2>Keterangan peta</h2>
     <div class="prose"><dl class="meta">
-      <dt>Judul</dt><dd>Peta Orthophoto PLTM Sako</dd>
-      <dt>Wilayah</dt><dd>Kabupaten Pesisir Selatan, Provinsi Sumatera Barat</dd>
-      <dt>Pembuat</dt><dd>Tim Magang Berdampak, PT. Tortuga Xcel Dynamics</dd>
+      <dt>Judul</dt><dd>Peta Ortofoto PLTM Sako</dd>
+      <dt>Wilayah</dt><dd>Kecamatan Ranah Ampek Hulu Tapan, Kabupaten Pesisir Selatan, Provinsi Sumatera Barat</dd>
+      <dt>Pembuat</dt><dd>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</dd>
       <dt>Tahun</dt><dd>2026</dd>
       <dt>Proyeksi</dt><dd>WGS 84 / UTM zona 47S (EPSG:32747); ditampilkan dalam Web Mercator</dd>
       <dt>Akurasi</dt><dd>CE90 0,194 m · LE90 0,091 m (6 titik uji)</dd>
-      <dt>Sumber</dt><dd>Foto udara dan LiDAR 27 Nov 2026; GNSS statik 26–27 Nov 2026; peta dasar © kontributor OpenStreetMap, citra satelit © Esri</dd>
+      <dt>Sumber</dt><dd>Foto udara dan LiDAR 27 November 2026; GNSS statik 26–27 November 2026; peta dasar © kontributor OpenStreetMap, citra satelit © Esri, Maxar, Earthstar Geographics</dd>
     </dl></div>
   </section>
 </aside>
-<div id="map" role="application" aria-label="Peta Orthophoto PLTM Sako"></div>
+<div id="map" role="application" aria-label="Peta Ortofoto PLTM Sako"></div>
 </div>
 <script src="../lib/leaflet.js"></script>
 <script src="../lib/lancar.js"></script>
@@ -436,7 +436,7 @@ const base={
   osm:location.protocol==='file:'
     ? L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:22,maxNativeZoom:16,opacity:.7,className:'osm-tiles',attribution:'Peta jalan © Esri, HERE, Garmin, © OpenStreetMap'})
     : L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:22,maxNativeZoom:19,opacity:.6,className:'osm-tiles',attribution:'© OpenStreetMap'}),
-  esri:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:22,maxNativeZoom:17,attribution:'Citra © Esri'}),
+  esri:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:22,maxNativeZoom:17,attribution:'Citra © Esri, Maxar, Earthstar Geographics'}),
   none:null
 };
 let curBase=base.osm.addTo(map);
@@ -500,7 +500,7 @@ tg.onclick=()=>{const m=side.classList.toggle('min');tg.firstElementChild.textCo
 
 /* Unsur peta */
 const CART=L.control({position:'topleft'});CART.onAdd=()=>{const d=L.DomUtil.create('div','box');d.id='cart';
-  d.innerHTML='<div class="t">Peta Orthophoto PLTM Sako</div><div class="s">Kabupaten Pesisir Selatan · Provinsi Sumatera Barat · 2026</div>';return d;};CART.addTo(map);
+  d.innerHTML='<div class="t">Peta Ortofoto PLTM Sako</div><div class="s">PLTM Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan · Provinsi Sumatera Barat · 2026</div>';return d;};CART.addTo(map);
 L.control.zoom({position:'topleft',zoomInTitle:'Perbesar',zoomOutTitle:'Perkecil'}).addTo(map);
 const N=L.control({position:'topright'});N.onAdd=()=>{const d=L.DomUtil.create('div','box north');
   d.innerHTML='<svg width="26" height="34" viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1 L23 31 L13 24 Z" fill="currentColor"/><path d="M13 1 L3 31 L13 24 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><b>U</b>';return d;};N.addTo(map);
@@ -519,7 +519,7 @@ function updLegend(){let h='';
   document.getElementById('mleg-bd').innerHTML=h||'<p class="note">Tidak ada lapisan aktif.</p>';}
 const SKALA=L.control.scale({imperial:false,position:'bottomleft',maxWidth:140}).addTo(map);
 const INFO=L.control({position:'bottomright'});INFO.onAdd=()=>{const d=L.DomUtil.create('div','box');d.id='info';
-  d.innerHTML=`<div><b>Proyeksi:</b> WGS 84 / UTM zona 47S (EPSG:32747)</div><div class="src"><b>Sumber:</b> Foto udara &amp; LiDAR 27 Nov 2026 · GNSS statik 2 BM dan 9 CP · Akurasi CE90 0,194 m, LE90 0,091 m · Peta dasar © OpenStreetMap</div><div><b>Tahun:</b> 2026</div><div class="by"><div class="lk "><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><b>Dibuat oleh</b><span>Tim Magang Berdampak, PT. Tortuga Xcel Dynamics</span></div><div class="xy" id="xy">Arahkan kursor ke peta untuk koordinat</div>`;
+  d.innerHTML=`<div><b>Proyeksi:</b> WGS 84 / UTM zona 47S (EPSG:32747)</div><div class="src"><b>Sumber:</b> Foto udara &amp; LiDAR 27 November 2026 · GNSS statik 2 BM, 9 CP · Akurasi CE90 0,194 m, LE90 0,091 m · Peta dasar © OpenStreetMap</div><div><b>Tahun:</b> 2026</div><div class="by"><div class="lk "><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><b>Dibuat oleh</b><span>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</span></div><div class="xy" id="xy">Arahkan kursor ke peta untuk koordinat</div>`;
   L.DomEvent.disableClickPropagation(d);return d;};INFO.addTo(map);
 const tulisXY=ll=>{const [x,y]=toUTM(ll.lat,ll.lng);document.getElementById('xy').textContent=`${KOOR.utm(x,y,0)} · ${KOOR.ll(ll.lat,ll.lng)}`;};
 map.on('mousemove click',e=>tulisXY(e.latlng));

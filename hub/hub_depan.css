@@ -12,6 +12,10 @@
 .hub-kat b{display:block;font-size:13px;line-height:1.25;font-weight:700}
 .hub-kat span{display:block;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
 .hub-kat.ada span{color:var(--acc);font-weight:700}
+/* Kategori tanpa item: tetap bisa dibuka, tampil redup dengan "0 item". */
+.hub-kat:not(.ada){background:transparent;border-style:dashed;opacity:.62}
+.hub-kat:not(.ada) .ic{background:var(--line);color:var(--muted)}
+.hub-kat:not(.ada):hover{opacity:.85}
 .hub-ulang{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:12px;font-weight:600;cursor:pointer}
 .hub-ulang:hover{border-color:var(--acc);color:var(--acc)}
 .hub-ulang:focus-visible{outline:2px solid var(--hi);outline-offset:2px}

@@ -1,6 +1,6 @@
 /* Dibuat otomatis oleh PETA SURVEI\hub\bangun_hub.py. Jangan diedit langsung. */
 window.HUB={
- "dibangun": "2026-12-06",
+ "dibangun": "2026-12-07",
  "kategori": [
   {
    "id": "laporan",
@@ -34,10 +34,10 @@ window.HUB={
   }
  ],
  "lokasi": {
-  "rupabumi": "Barong Tongkok, Kutai Barat",
-  "sesena": "PLTA Sesena",
-  "lombok": "Lombok (Kayangan & Poto Tano)",
-  "sako": "PLTM Sako"
+  "rupabumi": "Peta Rupabumi · Barong Tongkok, Kutai Barat",
+  "sesena": "PLTA Sesena · Tabang, Mamasa",
+  "lombok": "Pelabuhan Kayangan & Poto Tano · Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat",
+  "sako": "PLTM Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan"
  },
  "item": [
   {
