@@ -34,7 +34,7 @@ window.HUB={
   }
  ],
  "lokasi": {
-  "rupabumi": "Peta Rupabumi Barong Tongkok",
+  "rupabumi": "Barong Tongkok, Kutai Barat",
   "sesena": "PLTA Sesena",
   "lombok": "Lombok (Kayangan & Poto Tano)",
   "sako": "PLTM Sako"
@@ -47,7 +47,9 @@ window.HUB={
    "tanggal": "2026-12-04",
    "tanggal_teks": "4 Desember 2026",
    "penyusun": "Yunan Aryagama",
-   "lokasi": [],
+   "lokasi": [
+    "rupabumi"
+   ],
    "url": "berita/berita-survei-geospasial-bangkanai-melak/index.html"
   },
   {
