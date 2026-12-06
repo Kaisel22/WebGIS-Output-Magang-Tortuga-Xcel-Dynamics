@@ -402,9 +402,10 @@ header .eyebrow{padding-right:96px}
       <dt>Wilayah</dt><dd>Kecamatan Ranah Ampek Hulu Tapan, Kabupaten Pesisir Selatan, Provinsi Sumatera Barat</dd>
       <dt>Pembuat</dt><dd>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</dd>
       <dt>Tahun</dt><dd>2026</dd>
+      <dt>Survei</dt><dd>26–27 November 2026</dd>
       <dt>Proyeksi</dt><dd>WGS 84 / UTM zona 47S (EPSG:32747); ditampilkan dalam Web Mercator</dd>
       <dt>Akurasi</dt><dd>CE90 0,194 m · LE90 0,091 m (6 titik uji)</dd>
-      <dt>Sumber</dt><dd>Foto udara dan LiDAR 27 November 2026; GNSS statik 26–27 November 2026; peta dasar © kontributor OpenStreetMap, citra satelit © Esri, Maxar, Earthstar Geographics</dd>
+      <dt>Sumber</dt><dd>Survei lapangan 26–27 November 2026: GNSS statik 26–27 November, foto udara dan LiDAR 27 November; peta dasar © kontributor OpenStreetMap, citra satelit © Esri, Maxar, Earthstar Geographics</dd>
     </dl></div>
   </section>
 </aside>
@@ -519,7 +520,7 @@ function updLegend(){let h='';
   document.getElementById('mleg-bd').innerHTML=h||'<p class="note">Tidak ada lapisan aktif.</p>';}
 const SKALA=L.control.scale({imperial:false,position:'bottomleft',maxWidth:140}).addTo(map);
 const INFO=L.control({position:'bottomright'});INFO.onAdd=()=>{const d=L.DomUtil.create('div','box');d.id='info';
-  d.innerHTML=`<div><b>Proyeksi:</b> WGS 84 / UTM zona 47S (EPSG:32747)</div><div class="src"><b>Sumber:</b> Foto udara &amp; LiDAR 27 November 2026 · GNSS statik 2 BM, 9 CP · Akurasi CE90 0,194 m, LE90 0,091 m · Peta dasar © OpenStreetMap</div><div><b>Tahun:</b> 2026</div><div class="by"><div class="lk "><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><b>Dibuat oleh</b><span>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</span></div><div class="xy" id="xy">Arahkan kursor ke peta untuk koordinat</div>`;
+  d.innerHTML=`<div><b>Proyeksi:</b> WGS 84 / UTM zona 47S (EPSG:32747)</div><div class="src"><b>Sumber:</b> Survei 26–27 November 2026 · Foto udara &amp; LiDAR 27 November · GNSS statik 2 BM, 9 CP · Akurasi CE90 0,194 m, LE90 0,091 m · Peta dasar © OpenStreetMap</div><div><b>Tahun:</b> 2026</div><div class="by"><div class="lk "><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><b>Dibuat oleh</b><span>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</span></div><div class="xy" id="xy">Arahkan kursor ke peta untuk koordinat</div>`;
   L.DomEvent.disableClickPropagation(d);return d;};INFO.addTo(map);
 const tulisXY=ll=>{const [x,y]=toUTM(ll.lat,ll.lng);document.getElementById('xy').textContent=`${KOOR.utm(x,y,0)} · ${KOOR.ll(ll.lat,ll.lng)}`;};
 map.on('mousemove click',e=>tulisXY(e.latlng));
