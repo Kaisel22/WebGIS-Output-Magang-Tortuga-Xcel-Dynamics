@@ -22,6 +22,8 @@ Tautan langsung ke satu lokasi: `index.html?lokasi=sako`
 
 - `index.html`: halaman pembuka (peta Indonesia dan daftar lokasi).
 - `lib/`, `logo/`, `data/`: berkas bersama.
+- `laporan/`, `poster/`, `artikel/`, `berita/`, `modul/`, `ppt/`: halaman Output Magang. Dibuat otomatis oleh skrip `bangun_hub.py` di salinan lokal tim; jangan diedit langsung.
+- `hub/`: gaya dan skrip Output Magang, data item (`data_hub.js`) dan `config.json` (ID video pembuka dan penutup).
 - Satu folder per lokasi berisi `index.html` dan `data/`: ortofoto, ubin ortofoto resolusi penuh (`data/tiles`), DTM, titik kontrol, jalur terbang drone dan hasil uji akurasi (bila ada).
 
 ## Catatan

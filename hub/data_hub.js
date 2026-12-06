@@ -1,0 +1,47 @@
+/* Dibuat otomatis oleh PETA SURVEI\hub\bangun_hub.py. Jangan diedit langsung. */
+window.HUB={
+ "dibangun": "2026-12-06",
+ "kategori": [
+  {
+   "id": "laporan",
+   "nama": "Laporan Akhir",
+   "ikon": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/>"
+  },
+  {
+   "id": "poster",
+   "nama": "Poster",
+   "ikon": "<rect x=\"4\" y=\"3\" width=\"16\" height=\"18\" rx=\"2\"/><path d=\"M4 16l5-5 4 4 2-2 5 5\"/><circle cx=\"15\" cy=\"8\" r=\"1.6\"/>"
+  },
+  {
+   "id": "artikel",
+   "nama": "Artikel",
+   "ikon": "<path d=\"M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z\"/>"
+  },
+  {
+   "id": "berita",
+   "nama": "Berita",
+   "ikon": "<rect x=\"3\" y=\"5\" width=\"15\" height=\"15\" rx=\"2\"/><path d=\"M18 9h3v9a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4\"/>"
+  },
+  {
+   "id": "modul",
+   "nama": "Modul",
+   "ikon": "<path d=\"M2 9l10-5 10 5-10 5z\"/><path d=\"M6 11v5c3 2 9 2 12 0v-5M22 9v5\"/>"
+  },
+  {
+   "id": "ppt",
+   "nama": "PPT Pemaparan",
+   "ikon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M12 16v4M8 20h8M7 12l3-3 2 2 4-4\"/>"
+  }
+ ],
+ "lokasi": {
+  "rupabumi": "Peta Rupabumi Barong Tongkok",
+  "sesena": "PLTA Sesena",
+  "lombok": "Lombok (Kayangan & Poto Tano)",
+  "sako": "PLTM Sako"
+ },
+ "item": [],
+ "config": {
+  "video_pembuka_youtube_id": "",
+  "video_penutup_youtube_id": ""
+ }
+};

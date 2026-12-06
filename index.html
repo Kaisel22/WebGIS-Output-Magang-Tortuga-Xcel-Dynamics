@@ -7,6 +7,7 @@
 <title>WebGIS Output Magang Tortuga Xcel Dynamics</title>
 <meta name="description" content="WebGIS hasil survei LiDAR dan foto udara 2026: pilih lokasi pada peta Indonesia.">
 <link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="hub/hub_depan.css">
 <script>(function(){var t=null;try{t=localStorage.getItem("tema-peta")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;})();</script>
 <style>
 :root{
@@ -378,6 +379,8 @@ header .eyebrow{padding-right:96px}
     <h2>Pilih lokasi</h2>
     <ul class="lok" id="lok"></ul>
     <div class="tip"><svg class="i"><use href="#i-click"/></svg><span>Klik penanda di peta atau kartu di atas untuk membuka WebGIS lokasi itu.</span></div>
+    <section id="hub-output" aria-label="Output magang"></section>
+    <section id="hub-penutup" aria-label="Video penutup"></section>
   </section>
 </aside>
 <div id="map" role="application" aria-label="Peta Indonesia: pilih lokasi survei"></div>
@@ -470,6 +473,8 @@ function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.s
 setTheme(document.documentElement.dataset.theme==='dark'?'dark':'light');
 themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 </script>
+<script src="hub/data_hub.js"></script>
+<script src="hub/hub_depan.js"></script>
 <script src="lib/kartu_tim.js"></script>
 </body>
 </html>

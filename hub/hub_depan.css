@@ -1,0 +1,46 @@
+/* Hub Output Magang: bagian panel kiri halaman depan + video pembuka/penutup.
+   Sumber: PETA SURVEI\hub\aset\ (disalin oleh bangun_hub.py ke hub\ di folder unggah). */
+.hub-sek{margin-top:22px}
+.hub-sek h2{display:flex;align-items:center;gap:8px}
+.hub-sek h2 small{margin-left:auto;font-size:10.5px;letter-spacing:.02em;text-transform:none;font-weight:600;color:var(--muted)}
+.hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hub-kat{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding:11px 12px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+.hub-kat:hover{border-color:var(--acc);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hub-kat:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.hub-kat .ic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--acc-soft);color:var(--acc);flex:none}
+.hub-kat .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hub-kat b{display:block;font-size:13px;line-height:1.25;font-weight:700}
+.hub-kat span{display:block;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hub-kat.ada span{color:var(--acc);font-weight:700}
+.hub-ulang{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:12px;font-weight:600;cursor:pointer}
+.hub-ulang:hover{border-color:var(--acc);color:var(--acc)}
+.hub-ulang:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.hub-ulang svg{width:14px;height:14px;fill:currentColor}
+.hub-pen{position:relative;aspect-ratio:16/9;width:100%;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(150deg,var(--hd1),var(--hd2));color:#fff}
+.hub-pen .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:12px}
+.hub-pen .ph i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+.hub-pen .ph i svg{width:18px;height:18px;fill:#fff;margin-left:2px}
+.hub-pen .ph b{font-size:13px;font-weight:700}
+.hub-pen .ph span{font-size:11.5px;opacity:.8}
+.hub-pen button{all:unset;position:absolute;inset:0;cursor:pointer;background-size:cover;background-position:center}
+.hub-pen button:focus-visible{outline:2px solid var(--hi);outline-offset:-3px}
+.hub-pen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* Video pembuka: lapisan penuh layar di atas peta. */
+#hub-vp{position:fixed;inset:0;z-index:5000;display:flex;align-items:center;justify-content:center;padding:64px 16px 24px;background:rgba(6,20,18,.94);color:#fff;opacity:1;transition:opacity .35s ease}
+#hub-vp.tutup{opacity:0;pointer-events:none}
+#hub-vp .kot{position:relative;width:min(960px,100%,calc((100vh - 110px)*16/9));aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#08201e,#0b3b37 62%,#0e6b63);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#hub-vp .kot iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#hub-vp .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px}
+#hub-vp .ph b{font-size:clamp(17px,2.6vw,26px);font-weight:800;letter-spacing:-.01em}
+#hub-vp .ph span{font-size:13px;opacity:.8;font-variant-numeric:tabular-nums}
+#hub-vp .ph em{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+#hub-vp .kend{position:fixed;top:14px;right:14px;display:flex;gap:8px;z-index:1}
+#hub-vp .kend button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font:600 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+#hub-vp .kend button:hover{background:rgba(255,255,255,.26)}
+#hub-vp .kend button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#hub-vp .kend svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#hub-vp .kend .lw{background:#fff;color:#0b3b37;border-color:#fff}
+#hub-vp .kend .lw:hover{background:#e3f1ef}
+@media (max-width:767px){#hub-vp{padding:64px 10px 16px}#hub-vp .kend{top:10px;right:10px}#hub-vp .kend .sr span{display:none}}
+@media (prefers-reduced-motion:reduce){#hub-vp,.hub-kat{transition:none}.hub-kat:hover{transform:none}}
