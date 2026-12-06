@@ -4,5 +4,5 @@ Foto dan nama untuk kartu tim (klik logo UPI/XCEL).
 2. Di daftar.js:
    - tulis semua nama berkas foto di FOTO_TIM, mis. window.FOTO_TIM=['yunan_aryagama','dosen_pembimbing'];
    - isi PEMBIMBING_TIM, mis. dosen:{nama:'Dr. Nama Dosen',foto:'dosen_pembimbing'}, mentor:{nama:'Nama Mentor',foto:'mentor_magang'}.
-Yang belum ada fotonya tampil sebagai inisial; pembimbing tanpa nama tampil "Nama menyusul" dengan tanda "?".
+Yang belum ada fotonya tampil sebagai inisial; pembimbing tanpa nama tampil "Nama belum diisi" dengan tanda "?".
 Salin perubahan ke tim\ di ketiga situs: PETA SURVEI, _unggah_peta_survei, _unggah_github.

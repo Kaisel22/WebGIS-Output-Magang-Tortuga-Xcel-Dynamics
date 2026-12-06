@@ -50,7 +50,7 @@ window.HUB={
    "lokasi": [
     "rupabumi"
    ],
-   "url": "berita/berita-survei-geospasial-bangkanai-melak/index.html"
+   "url": "berita/berita-survei-geospasial-bangkanai-melak/"
   },
   {
    "slug": "berita-leveling-koridor-plaju",
@@ -60,7 +60,7 @@ window.HUB={
    "tanggal_teks": "4 Desember 2026",
    "penyusun": "Yunan Aryagama",
    "lokasi": [],
-   "url": "berita/berita-leveling-koridor-plaju/index.html"
+   "url": "berita/berita-leveling-koridor-plaju/"
   },
   {
    "slug": "berita-pemetaan-topografi-mamasa",
@@ -72,9 +72,10 @@ window.HUB={
    "lokasi": [
     "sesena"
    ],
-   "url": "berita/berita-pemetaan-topografi-mamasa/index.html"
+   "url": "berita/berita-pemetaan-topografi-mamasa/"
   }
  ],
+ "akhiran": "",
  "config": {
   "video_pembuka_youtube_id": "",
   "video_penutup_youtube_id": ""
