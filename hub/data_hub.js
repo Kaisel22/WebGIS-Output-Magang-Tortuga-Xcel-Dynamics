@@ -39,7 +39,40 @@ window.HUB={
   "lombok": "Lombok (Kayangan & Poto Tano)",
   "sako": "PLTM Sako"
  },
- "item": [],
+ "item": [
+  {
+   "slug": "berita-survei-geospasial-bangkanai-melak",
+   "kat": "berita",
+   "judul": "Menjelajahi Lanskap Kalimantan Lewat Survei Geospasial Bangkanai hingga Melak",
+   "tanggal": "2026-12-04",
+   "tanggal_teks": "4 Desember 2026",
+   "penyusun": "Yunan Aryagama",
+   "lokasi": [],
+   "url": "berita/berita-survei-geospasial-bangkanai-melak/index.html"
+  },
+  {
+   "slug": "berita-leveling-koridor-plaju",
+   "kat": "berita",
+   "judul": "Di Balik Garis Elevasi 20 Kilometer: Pengalaman Leveling Lapangan di Koridor Plaju",
+   "tanggal": "2026-12-04",
+   "tanggal_teks": "4 Desember 2026",
+   "penyusun": "Yunan Aryagama",
+   "lokasi": [],
+   "url": "berita/berita-leveling-koridor-plaju/index.html"
+  },
+  {
+   "slug": "berita-pemetaan-topografi-mamasa",
+   "kat": "berita",
+   "judul": "Dari Perbukitan hingga Aliran Sungai: Misi Pemetaan Topografi di Mamasa",
+   "tanggal": "2026-12-04",
+   "tanggal_teks": "4 Desember 2026",
+   "penyusun": "Yunan Aryagama",
+   "lokasi": [
+    "sesena"
+   ],
+   "url": "berita/berita-pemetaan-topografi-mamasa/index.html"
+  }
+ ],
  "config": {
   "video_pembuka_youtube_id": "",
   "video_penutup_youtube_id": ""
