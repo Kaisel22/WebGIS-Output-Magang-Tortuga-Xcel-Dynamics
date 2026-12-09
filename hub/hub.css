@@ -99,3 +99,6 @@ footer.ft .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-b
 }
 @media (prefers-reduced-motion:reduce){.kartu{transition:none}.kartu:hover{transform:none}}
 @media print{.hd .bar{display:none}.hd{background:none;color:#000}.hd::after{display:none}.eyebrow a{color:#000}}
+
+/* HP: tautan kecil dibuat lebih mudah disentuh */
+@media (max-width:760px){.eyebrow a,a.chip,footer a,.wrap>a,.meta a{display:inline-flex;align-items:center;min-height:32px}}

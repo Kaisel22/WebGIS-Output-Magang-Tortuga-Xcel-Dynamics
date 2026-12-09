@@ -328,6 +328,7 @@ header .eyebrow{padding-right:96px}
 @media (prefers-reduced-motion:reduce){.pinlok.siap::after{animation:none}}
 .nmlok{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:2px 7px;font-size:11.5px;font-weight:700;box-shadow:var(--shadow)}
 .nmlok::before{display:none}
+.nmlok b{display:block;font-weight:700}.nmlok .nmlok-l{display:block;font-size:10px;font-weight:500;opacity:.75;white-space:nowrap}
 .kartu h3{margin:0 0 2px;font-size:15px}.kartu p{margin:0 0 8px;color:var(--muted);font-size:12px}
 .kartu a.buka,.kartu span.buka{display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:12.5px;padding:7px 12px;border-radius:9px;text-decoration:none}
 .kartu span.buka{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
@@ -348,6 +349,7 @@ header .eyebrow{padding-right:96px}
 #bmk input:checked+label{background:var(--acc);color:var(--acc-ink)}
 #bmk input:focus-visible+label{outline:2px solid var(--hi);outline-offset:1px}
 </style>
+<link rel="stylesheet" href="lib/hp.css">
 </head>
 <body>
 
@@ -387,9 +389,7 @@ header .eyebrow{padding-right:96px}
 </div>
 <script src="lib/leaflet.js"></script>
 <script src="data/indonesia.js"></script>
-<script>window.LOK=[{"id": "rupabumi", "no": "1", "proyek": "Peta Rupabumi", "lokasi": "Barong Tongkok, Kutai Barat", "nama": "Peta Rupabumi · Barong Tongkok, Kutai Barat", "wil": "Kalimantan Timur", "tgl": "4 September 2026", "jenis": "Toponimi · DTM · ortofoto", "lat": -0.245, "lon": 115.7, "url": "https://kaisel22.github.io/Peta-Rupabumi/", "status": "siap"}, {"id": "sesena", "no": "2", "proyek": "PLTA Sesena", "lokasi": "Tabang, Mamasa", "nama": "PLTA Sesena · Tabang, Mamasa", "wil": "Sulawesi Barat", "tgl": "Oktober 2026", "jenis": "LiDAR · ortofoto", "lat": -2.905, "lon": 119.527, "url": "sesena/index.html", "status": "siap"}, {"id": "lombok", "no": "3", "proyek": "Pelabuhan Kayangan & Poto Tano", "lokasi": "Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat", "nama": "Pelabuhan Kayangan & Poto Tano · Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat", "wil": "Nusa Tenggara Barat", "tgl": "16–17 November 2026", "jenis": "LiDAR · ortofoto", "lat": -8.4858, "lon": 116.6749, "url": "lombok/index.html", "status": "siap"}, {"id": "sako", "no": "4", "proyek": "PLTM Sako", "lokasi": "Ranah Ampek Hulu Tapan, Pesisir Selatan", "nama": "PLTM Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan", "wil": "Sumatera Barat", "tgl": "26–27 November 2026", "jenis": "LiDAR · ortofoto", "lat": -2.125, "lon": 101.213, "url": "sako/index.html", "status": "siap"}];
-/* Dibuka dari berkas di PC: Peta Rupabumi memakai salinan lokal terbaru (_unggah_github), bukan versi online. */
-if(location.protocol==='file:'){const r=window.LOK.find(l=>l.id==='rupabumi');if(r)r.url='../_unggah_github/index.html';}
+<script>window.LOK=[{"id": "rupabumi", "no": "1", "proyek": "Peta Penggunaan Lahan", "lokasi": "Barong Tongkok, Kutai Barat", "nama": "Peta Penggunaan Lahan · Barong Tongkok, Kutai Barat", "wil": "Kalimantan Timur", "tgl": "4 September 2026", "jenis": "Toponimi · DTM · ortofoto", "lat": -0.245, "lon": 115.7, "url": "penggunaan-lahan/index.html", "status": "siap"}, {"id": "sesena", "no": "2", "proyek": "PLTA Mamasa", "lokasi": "Tabang, Mamasa", "nama": "PLTA Mamasa · Tabang, Mamasa", "wil": "Sulawesi Barat", "tgl": "Oktober 2026", "jenis": "LiDAR · ortofoto", "lat": -2.905, "lon": 119.527, "url": "mamasa/index.html", "status": "siap"}, {"id": "lombok", "no": "3", "proyek": "Pelabuhan Kayangan & Poto Tano", "lokasi": "Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat", "nama": "Pelabuhan Kayangan & Poto Tano · Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat", "wil": "Nusa Tenggara Barat", "tgl": "16–17 November 2026", "jenis": "LiDAR · ortofoto", "lat": -8.4858, "lon": 116.6749, "url": "lombok/index.html", "status": "siap"}, {"id": "sako", "no": "4", "proyek": "Sako", "lokasi": "Ranah Ampek Hulu Tapan, Pesisir Selatan", "nama": "Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan", "wil": "Sumatera Barat", "tgl": "26–27 November 2026", "jenis": "LiDAR · ortofoto", "lat": -2.125, "lon": 101.213, "url": "sako/index.html", "status": "siap"}];
 const L0=window.LOK,Q=new URLSearchParams(location.search);
 const pilih=Q.get('lokasi');if(pilih){const l=L0.find(x=>x.id===pilih&&x.status==='siap');if(l)location.replace(l.url);}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -399,7 +399,7 @@ map.attributionControl.addAttribution('Batas provinsi: Natural Earth');
 const css=getComputedStyle(document.documentElement);
 const gelap=document.documentElement.dataset.theme==='dark';
 const prov=L.geoJSON(INDO,{style:f=>({color:gelap?'#3d4b49':'#b8c6c2',weight:.8,fillColor:f.properties.admin==='Indonesia'?(gelap?'#24302e':'#dfe8e5'):(gelap?'#1a2120':'#eef2f1'),fillOpacity:0,opacity:.5})}).addTo(map);
-/* Peta dasar ubin, sama seperti Peta Rupabumi (perlu internet) */
+/* Peta dasar ubin, sama seperti Peta Penggunaan Lahan (perlu internet) */
 const base={
   osm:location.protocol==='file:'
     ? L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:16,opacity:.7,className:'osm-tiles',attribution:'Peta jalan © Esri, HERE, Garmin, © OpenStreetMap'})
@@ -418,7 +418,7 @@ document.querySelectorAll('#bmk input[name=bm]').forEach(r=>r.onchange=()=>ganti
 const M={};
 function kartu(l){return `<div class="kartu"><h3>${esc(l.nama)}</h3><p>${esc(l.wil)}<br>Survei ${esc(l.tgl)} · ${esc(l.jenis)}</p>${l.status==='siap'?`<a class="buka" href="${esc(l.url)}">Buka WebGIS →</a>`:'<span class="buka">Sedang dibuat</span>'}${l.kira?'<div class="kr">Letak penanda masih perkiraan.</div>':''}</div>`;}
 L0.forEach(l=>{const m=L.marker([l.lat,l.lon],{icon:L.divIcon({className:'',html:`<div class="pinlok ${l.status}">${l.no}</div>`,iconSize:[30,30],iconAnchor:[15,15]}),zIndexOffset:l.status==='siap'?500:0});
-  m.bindTooltip(esc(l.proyek||l.nama),{permanent:true,direction:l.id==='sesena'?'left':'right',offset:l.id==='sesena'?[-16,0]:[16,0],className:'nmlok'});
+  m.bindTooltip(`<b>${esc(l.proyek||l.nama)}</b>${l.lokasi?`<span class="nmlok-l">${esc(l.lokasi)}</span>`:''}`,{permanent:true,direction:l.id==='sako'?'right':'left',offset:l.id==='sako'?[16,0]:[-16,0],className:'nmlok'});
   m.bindPopup(kartu(l),{maxWidth:260});
   m.on('popupopen',()=>sorot(l.id));m.addTo(map);M[l.id]=m;});
 const ul=document.getElementById('lok');
@@ -480,5 +480,6 @@ themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'l
 <script src="hub/data_hub.js"></script>
 <script src="hub/hub_depan.js"></script>
 <script src="lib/kartu_tim.js"></script>
+<script src="lib/label_rapi.js"></script>
 </body>
 </html>

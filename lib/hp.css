@@ -1,0 +1,13 @@
+/* Tampilan HP (lebar 760 px ke bawah): seluruh panel bawah ikut bergulir sehingga
+   judul dan logo tidak memakan ruang tetap; tab menempel di atas saat digulir. */
+@media screen and (max-width:760px){
+  #side:not(.min){overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  #side:not(.min)>.tab{overflow:visible;flex:none;min-height:auto}
+  #side:not(.min)>header,#side:not(.min)>nav{flex:none}
+  #side:not(.min)>nav{position:sticky;top:0;z-index:5;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+  .leaflet-tooltip.nm{font-size:10px;padding:0 4px}
+  .leaflet-tooltip.nmlok{font-size:10.5px;padding:2px 6px}
+  .leaflet-tooltip.nmlok .nmlok-l{display:none}
+  #side input[type=range]{height:28px}
+  .leaflet-marker-icon:not(img)::after{content:"";position:absolute;inset:-8px}
+}

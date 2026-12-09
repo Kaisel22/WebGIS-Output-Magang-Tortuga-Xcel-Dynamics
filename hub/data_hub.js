@@ -34,10 +34,10 @@ window.HUB={
   }
  ],
  "lokasi": {
-  "rupabumi": "Peta Rupabumi · Barong Tongkok, Kutai Barat",
-  "sesena": "PLTA Sesena · Tabang, Mamasa",
+  "rupabumi": "Peta Penggunaan Lahan · Barong Tongkok, Kutai Barat",
+  "sesena": "PLTA Mamasa · Tabang, Mamasa",
   "lombok": "Pelabuhan Kayangan & Poto Tano · Pringgabaya, Lombok Timur & Poto Tano, Sumbawa Barat",
-  "sako": "PLTM Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan"
+  "sako": "Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan"
  },
  "item": [
   {

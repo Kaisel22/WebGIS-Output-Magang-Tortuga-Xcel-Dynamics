@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 22s-8-7-8-12.5a8 8 0 0 1 16 0C20 15 12 22 12 22z' fill='%230e6b63'/%3E%3Ccircle cx='12' cy='9.5' r='3' fill='%23fff'/%3E%3C/svg%3E">
 <title>Pelabuhan Kayangan &amp; Poto Tano · WebGIS Output Magang</title>
-<meta name="description" content="Peta ortofoto Lombok, Pelabuhan Kayangan dan Poto Tano, Provinsi Nusa Tenggara Barat (2026): ortofoto, DTM, dan titik kontrol GNSS.">
+<meta name="description" content="Peta ortofoto Pelabuhan Kayangan dan Poto Tano, Provinsi Nusa Tenggara Barat (2026): ortofoto, DTM, dan titik kontrol GNSS.">
 <link rel="stylesheet" href="../lib/leaflet.css">
 <script>(function(){var t=null;try{t=localStorage.getItem("tema-peta")}catch(e){}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;})();</script>
 <style>
@@ -331,6 +331,7 @@ header .eyebrow{padding-right:96px}
 .jauh .nm,.jauh .lbl-t{display:none}.jauh .mk{transform:scale(.6)}
 #back{position:relative;z-index:1;display:inline-flex;align-items:center;gap:4px;margin-top:6px;color:#fff;opacity:.85;font-size:12px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}#back:hover{opacity:1}#back svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
 </style>
+<link rel="stylesheet" href="../lib/hp.css">
 </head>
 <body>
 <script src="../lib/pembuka.js"></script>
@@ -353,10 +354,10 @@ header .eyebrow{padding-right:96px}
 <aside id="side">
   <header>
     <div class="eyebrow"><svg class="i" style="width:14px;height:14px"><use href="#i-pin"/></svg>WebGIS ortofoto <span class="yr">2026</span></div>
-    <h1 id="judul">Peta Ortofoto Lombok</h1>
+    <h1 id="judul">Peta Ortofoto Pelabuhan Kayangan &amp; Poto Tano</h1>
     <p id="subjudul">Pelabuhan Kayangan &amp; Poto Tano · Pringgabaya, Lombok Timur &amp; Poto Tano, Sumbawa Barat · Nusa Tenggara Barat</p>
     <a id="back" href="../index.html" title="Kembali ke peta utama (semua lokasi dan output magang)"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>Kembali ke peta utama</a>
-    <div class="kpi" id="kpi"><div><b>3,1–3,3</b><span>cm/piksel ortofoto</span></div><div><b>27</b><span>titik kontrol</span></div><div><b>150</b><span>ha luas area</span></div><div><b>1–61</b><span>m tinggi DTM</span></div></div>
+    <div class="kpi" id="kpi"><div><b>3,1–3,3</b><span>cm/piksel ortofoto</span></div><div><b>27</b><span>titik kontrol</span></div><div><b>149</b><span>ha luas area</span></div><div><b>1–59</b><span>m tinggi DTM</span></div></div>
     <div class="credit"><div class="lk kilau"><span class="ub u1"><img src="../logo/upi.svg" alt="Logo UPI"></span><i class="hb" aria-hidden="true"></i><span class="ub u2"><img src="../logo/xcel.webp" alt="Logo Tortuga Xcel Dynamics"></span><em class="pt">Universitas <br>Pendidikan Indonesia</em><em class="pt">Tortuga <br>Xcel Dynamics</em></div><span><b>Dibuat oleh</b><span class="nmp"><i>Tim Magang Berdampak,</i> <i>PT Tortuga Xcel Dynamics</i></span></span></div>
     <button id="theme" type="button"></button>
     <button id="toggle" aria-expanded="true"><span>Sembunyikan</span></button>
@@ -376,7 +377,7 @@ header .eyebrow{padding-right:96px}
     </div>
     <div class="card">
       <div class="lyr"><span class="ic"><svg class="i"><use href="#i-mount"/></svg></span>
-        <label for="c-dtm">DTM LiDAR (model medan digital)<small>Tinggi tanah 1–61 m · resolusi asli 17,9–29,1 cm</small></label>
+        <label for="c-dtm">DTM LiDAR (model medan digital)<small>Tinggi tanah 1–59 m · resolusi asli 17,9–29,1 cm</small></label>
         <span class="sw-t"><input type="checkbox" id="c-dtm"><i></i></span></div>
       <div class="op"><span>Transparansi</span><input type="range" id="o-dtm" min="0" max="1" step=".05" value="0.85"></div>
       <div class="ramp"></div><div class="rampl" id="rampl-dtm"></div><div class="simb" id="ramp-ket" style="margin-left:42px;color:var(--muted)"></div>
@@ -399,7 +400,7 @@ header .eyebrow{padding-right:96px}
   <section class="tab" id="t-tentang">
     <h2>Keterangan peta</h2>
     <div class="prose"><dl class="meta">
-      <dt>Judul</dt><dd>Peta Ortofoto Lombok</dd>
+      <dt>Judul</dt><dd>Peta Ortofoto Pelabuhan Kayangan &amp; Poto Tano</dd>
       <dt>Wilayah</dt><dd>Pelabuhan Kayangan (Kecamatan Pringgabaya, Kabupaten Lombok Timur) dan Pelabuhan Poto Tano (Kecamatan Poto Tano, Kabupaten Sumbawa Barat), Provinsi Nusa Tenggara Barat</dd>
       <dt>Pembuat</dt><dd>Tim Magang Berdampak, PT Tortuga Xcel Dynamics</dd>
       <dt>Tahun</dt><dd>2026</dd>
@@ -409,7 +410,7 @@ header .eyebrow{padding-right:96px}
     </dl></div>
   </section>
 </aside>
-<div id="map" role="application" aria-label="Peta Ortofoto Lombok"></div>
+<div id="map" role="application" aria-label="Peta Ortofoto Pelabuhan Kayangan &amp; Poto Tano"></div>
 </div>
 <script src="../lib/leaflet.js"></script>
 <script src="../lib/lancar.js"></script>
@@ -431,7 +432,7 @@ const map=L.map('map',{zoomControl:false,maxZoom:21,minZoom:9,zoomSnap:.25,attri
 map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 ['vek','dtm','citra'].forEach((p,i)=>map.createPane(p).style.zIndex=[330,320,300][i]);
 map.createPane('atas').style.zIndex=420;
-/* Peta dasar ubin, sama seperti Peta Rupabumi (perlu internet) */
+/* Peta dasar ubin, sama seperti Peta Penggunaan Lahan (perlu internet) */
 const base={
   osm:location.protocol==='file:'
     ? L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:16,opacity:.7,className:'osm-tiles',attribution:'Peta jalan © Esri, HERE, Garmin, © OpenStreetMap'})
@@ -490,7 +491,7 @@ tg.onclick=()=>{const m=side.classList.toggle('min');tg.firstElementChild.textCo
 
 /* Unsur peta */
 const CART=L.control({position:'topleft'});CART.onAdd=()=>{const d=L.DomUtil.create('div','box');d.id='cart';
-  d.innerHTML='<div class="t">Peta Ortofoto Lombok</div><div class="s">Pelabuhan Kayangan &amp; Poto Tano · Provinsi Nusa Tenggara Barat · 2026</div>';return d;};CART.addTo(map);
+  d.innerHTML='<div class="t">Peta Ortofoto Pelabuhan Kayangan &amp; Poto Tano</div><div class="s">Pelabuhan Kayangan &amp; Poto Tano · Provinsi Nusa Tenggara Barat · 2026</div>';return d;};CART.addTo(map);
 L.control.zoom({position:'topleft',zoomInTitle:'Perbesar',zoomOutTitle:'Perkecil'}).addTo(map);
 const N=L.control({position:'topright'});N.onAdd=()=>{const d=L.DomUtil.create('div','box north');
   d.innerHTML='<svg width="26" height="34" viewBox="0 0 26 34" aria-hidden="true"><path d="M13 1 L23 31 L13 24 Z" fill="currentColor"/><path d="M13 1 L3 31 L13 24 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><b>U</b>';return d;};N.addTo(map);
@@ -527,7 +528,7 @@ if(D.kabupaten.features.length)LOC.addTo(map);
   const P=([x,y])=>[(ox+(x-x0)*s).toFixed(1),(H-6-(y-y0)*s).toFixed(1)].join(','),Dd=r=>r.map(q=>'M'+q.map(P).join('L')+'Z').join('');
   const isi=ks.map(f=>`<path d="${Dd(ring(f.geometry))}" fill="#9aa6a3" fill-opacity=".28" stroke="#7d8a87" stroke-width=".8"/>`).join('');
   const dot=LK.map(p=>{const a=P(p).split(',');return `<circle cx="${a[0]}" cy="${a[1]}" r="4" style="fill:var(--acc);stroke:var(--panel)" stroke-width="1.6"/>`;}).join('');
-  document.getElementById('loc').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Letak Lombok"><text x="8" y="15" font-size="10" font-weight="700" fill="currentColor">Peta indeks Lombok</text>${isi}${dot}</svg>`;})();
+  document.getElementById('loc').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Letak Pelabuhan Kayangan dan Poto Tano"><text x="8" y="15" font-size="10" font-weight="700" fill="currentColor">Peta indeks Lombok</text>${isi}${dot}</svg>`;})();
 updLegend();
 
 /* Tampilan awal: seluruh area data */
@@ -566,5 +567,6 @@ themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'l
 <script src="../lib/keadaan.js"></script>
 <script src="../lib/kartu_tim.js"></script>
 <script src="../hub/hub_terkait.js"></script>
+<script src="../lib/label_rapi.js"></script>
 </body>
 </html>

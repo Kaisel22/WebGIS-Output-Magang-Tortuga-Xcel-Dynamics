@@ -8,10 +8,10 @@ Kode sumber: https://github.com/Kaisel22/WebGIS-Output-Magang-Tortuga-Xcel-Dynam
 
 ## Lokasi (urut tanggal survei)
 
-1. Peta Rupabumi Segmen Sendawar, Kalimantan Timur: 4 September 2026, repo terpisah: https://kaisel22.github.io/Peta-Rupabumi/
-2. PLTA Sesena, Sulawesi Barat: Oktober 2026 (`sesena/`)
-3. Lombok, NTB: 16–17 November 2026 (`lombok/`)
-4. PLTM Sako, Sumatera Barat: 27 November 2026 (`sako/`)
+1. Peta Penggunaan Lahan · Barong Tongkok, Kutai Barat, Kalimantan Timur: 4 September 2026, folder `penggunaan-lahan/` (dulu repo terpisah Peta-Rupabumi)
+2. PLTA Mamasa, Sulawesi Barat: Oktober 2026 (`mamasa/`; alamat lama `sesena/` dialihkan)
+3. Pelabuhan Kayangan & Poto Tano, NTB: 16–17 November 2026 (`lombok/`)
+4. Sako, Sumatera Barat: 26–27 November 2026 (`sako/`)
 
 ## Membuka di komputer
 

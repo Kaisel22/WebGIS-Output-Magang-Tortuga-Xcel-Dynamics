@@ -1,0 +1,8 @@
+Foto dan nama untuk kartu tim (klik logo UPI/XCEL).
+1. Simpan foto di folder ini dalam format .webp (persegi, wajah di tengah, sekitar 300 x 300 piksel):
+   yunan_aryagama.webp, farihin_alwi.webp, muhammad_fiqia_akbar.webp, dan foto pembimbing (mis. dosen_pembimbing.webp, mentor_magang.webp).
+2. Di daftar.js:
+   - tulis semua nama berkas foto di FOTO_TIM, mis. window.FOTO_TIM=['yunan_aryagama','dosen_pembimbing'];
+   - isi PEMBIMBING_TIM, mis. dosen:{nama:'Dr. Nama Dosen',foto:'dosen_pembimbing'}, mentor:{nama:'Nama Mentor',foto:'mentor_magang'}.
+Yang belum ada fotonya tampil sebagai inisial; pembimbing tanpa nama tampil "Nama menyusul" dengan tanda "?".
+Salin perubahan ke tim\ di ketiga situs: PETA SURVEI, _unggah_peta_survei, _unggah_github.
