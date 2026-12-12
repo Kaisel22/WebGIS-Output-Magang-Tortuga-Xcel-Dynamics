@@ -48,3 +48,6 @@
 #hub-vp .kend .lw:hover{background:#e3f1ef}
 @media (max-width:767px){#hub-vp{padding:64px 10px 16px}#hub-vp .kend{top:10px;right:10px}#hub-vp .kend .sr span{display:none}}
 @media (prefers-reduced-motion:reduce){#hub-vp,.hub-kat{transition:none}.hub-kat:hover{transform:none}}
+
+/* Jumlah kategori ganjil: tombol terakhir selebar panel */
+.hub-grid>.hub-kat:last-child:nth-child(odd){grid-column:1/-1}

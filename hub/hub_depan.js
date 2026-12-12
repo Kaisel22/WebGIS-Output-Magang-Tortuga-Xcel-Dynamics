@@ -1,4 +1,4 @@
-/* Hub Output Magang di halaman depan: 6 tombol kategori, video pembuka (lapisan penuh layar) dan video penutup.
+/* Hub Output Magang di halaman depan: tombol kategori, video pembuka (lapisan penuh layar) dan video penutup.
    Video dan tombol "Putar video pembuka" hanya tampil bila ID YouTube diisi di hub/config.json.
    Data dari hub/data_hub.js (dibuat bangun_hub.py). Sumber: PETA SURVEI\hub\aset\. */
 (()=>{

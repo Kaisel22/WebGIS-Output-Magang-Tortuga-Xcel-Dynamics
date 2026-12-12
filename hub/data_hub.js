@@ -1,11 +1,16 @@
 /* Dibuat otomatis oleh PETA SURVEI\hub\bangun_hub.py. Jangan diedit langsung. */
 window.HUB={
- "dibangun": "2026-12-07",
+ "dibangun": "2026-12-12",
  "kategori": [
   {
    "id": "laporan",
    "nama": "Laporan Akhir",
    "ikon": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5M9 13h6M9 17h6\"/>"
+  },
+  {
+   "id": "logbook",
+   "nama": "Logbook",
+   "ikon": "<rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M9 3v18M12 8h4M12 12h4M12 16h3\"/>"
   },
   {
    "id": "poster",
@@ -40,6 +45,131 @@ window.HUB={
   "sako": "Sako · Ranah Ampek Hulu Tapan, Pesisir Selatan"
  },
  "item": [
+  {
+   "slug": "poster-ortofoto-mavic3e-zenmuse-l3",
+   "kat": "poster",
+   "judul": "Perbandingan Kualitas Geometrik, Radiometrik, dan Visual Ortofoto DJI Mavic 3E dan Zenmuse L3",
+   "tanggal": "2026-12-12",
+   "tanggal_teks": "12 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar, Yunan Aryagama, Farihin Alwi",
+   "lokasi": [
+    "rupabumi"
+   ],
+   "url": "poster/poster-ortofoto-mavic3e-zenmuse-l3/"
+  },
+  {
+   "slug": "ppt-pemaparan-akhir-magang",
+   "kat": "ppt",
+   "judul": "Paparan Akhir Hasil Magang SPIG Periode Ganjil 2026",
+   "tanggal": "2026-12-12",
+   "tanggal_teks": "12 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar, Yunan Aryagama, Farihin Alwi",
+   "lokasi": [
+    "rupabumi",
+    "sesena",
+    "lombok",
+    "sako"
+   ],
+   "url": "ppt/ppt-pemaparan-akhir-magang/"
+  },
+  {
+   "slug": "artikel-ortofoto-mavic3e-zenmuse-l3",
+   "kat": "artikel",
+   "judul": "Evaluasi Komparatif Kualitas Geometrik, Radiometrik, dan Visual Ortofoto Hasil Akuisisi Kamera DJI Mavic 3E dan DJI Zenmuse L3 pada Area dengan Karakteristik Tutupan Lahan yang Beragam",
+   "tanggal": "2026-12-12",
+   "tanggal_teks": "12 Desember 2026",
+   "penyusun": "Yunan Aryagama, Farihin Alwi, Muhammad Fiqia Akbar",
+   "lokasi": [
+    "rupabumi"
+   ],
+   "url": "artikel/artikel-ortofoto-mavic3e-zenmuse-l3/"
+  },
+  {
+   "slug": "modul-gnss-trimble-r8s-rtk",
+   "kat": "modul",
+   "judul": "Pengoperasian GNSS Trimble R8s: RTK dengan Radio UHF Internal dan Eksternal",
+   "tanggal": "2026-12-10",
+   "tanggal_teks": "10 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar, Yunan Aryagama, Farihin Alwi",
+   "lokasi": [],
+   "url": "modul/modul-gnss-trimble-r8s-rtk/"
+  },
+  {
+   "slug": "modul-gnss-statik-radial-tbc",
+   "kat": "modul",
+   "judul": "Pengolahan Data GNSS Statik Radial dengan Trimble Business Center",
+   "tanggal": "2026-12-10",
+   "tanggal_teks": "10 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar, Yunan Aryagama, Farihin Alwi",
+   "lokasi": [],
+   "url": "modul/modul-gnss-statik-radial-tbc/"
+  },
+  {
+   "slug": "laporan-yunan-aryagama",
+   "kat": "laporan",
+   "judul": "Survei UAV LiDAR dan Topografi Rencana Pembangunan PLTA di Kabupaten Mamasa",
+   "tanggal": "2026-12-08",
+   "tanggal_teks": "8 Desember 2026",
+   "penyusun": "Yunan Aryagama",
+   "lokasi": [
+    "sesena"
+   ],
+   "url": "laporan/laporan-yunan-aryagama/"
+  },
+  {
+   "slug": "laporan-muhammad-fiqia-akbar",
+   "kat": "laporan",
+   "judul": "Laporan Akhir Magang PT Tortuga Xcel Dynamics: Survei Jalur Infrastruktur Linear di Kalimantan Timur dan Sumatera Selatan",
+   "tanggal": "2026-12-08",
+   "tanggal_teks": "8 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar",
+   "lokasi": [
+    "rupabumi"
+   ],
+   "url": "laporan/laporan-muhammad-fiqia-akbar/"
+  },
+  {
+   "slug": "laporan-farihin-alwi",
+   "kat": "laporan",
+   "judul": "Laporan Akhir Magang PT Tortuga Xcel Dynamics: Kerangka Kontrol GNSS Statik di Kutai Barat",
+   "tanggal": "2026-12-08",
+   "tanggal_teks": "8 Desember 2026",
+   "penyusun": "Farihin Alwi",
+   "lokasi": [
+    "rupabumi"
+   ],
+   "url": "laporan/laporan-farihin-alwi/"
+  },
+  {
+   "slug": "logbook-yunan-aryagama",
+   "kat": "logbook",
+   "judul": "Logbook Magang Yunan Aryagama",
+   "tanggal": "2026-12-07",
+   "tanggal_teks": "7 Desember 2026",
+   "penyusun": "Yunan Aryagama",
+   "lokasi": [],
+   "url": "logbook/logbook-yunan-aryagama/"
+  },
+  {
+   "slug": "logbook-muhammad-fiqia-akbar",
+   "kat": "logbook",
+   "judul": "Logbook Magang Muhammad Fiqia Akbar",
+   "tanggal": "2026-12-07",
+   "tanggal_teks": "7 Desember 2026",
+   "penyusun": "Muhammad Fiqia Akbar",
+   "lokasi": [],
+   "url": "logbook/logbook-muhammad-fiqia-akbar/"
+  },
+  {
+   "slug": "logbook-farihin-alwi",
+   "kat": "logbook",
+   "judul": "Logbook Magang Farihin Alwi",
+   "tanggal": "2026-12-07",
+   "tanggal_teks": "7 Desember 2026",
+   "penyusun": "Farihin Alwi",
+   "lokasi": [],
+   "url": "logbook/logbook-farihin-alwi/"
+  },
   {
    "slug": "berita-survei-geospasial-bangkanai-melak",
    "kat": "berita",
