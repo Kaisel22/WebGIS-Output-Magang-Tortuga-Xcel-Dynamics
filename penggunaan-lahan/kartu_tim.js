@@ -5,8 +5,6 @@
 'use strict';
 /* Pembimbing (k: dosen, mentor): nama dan foto diisi lewat tim/daftar.js (window.PEMBIMBING_TIM), bukan di sini. */
 const TIM=[
-  {k:'dosen',n:'Nama menyusul',p:'Dosen Pembimbing',kosong:1},
-  {k:'mentor',n:'Nama menyusul',p:'Mentor Magang',kosong:1},
   {n:'Yunan Aryagama',i:'YA',f:'yunan_aryagama'},
   {n:'Farihin Alwi',i:'FA',f:'farihin_alwi'},
   {n:'Muhammad Fiqia Akbar',i:'MFA',f:'muhammad_fiqia_akbar'}
